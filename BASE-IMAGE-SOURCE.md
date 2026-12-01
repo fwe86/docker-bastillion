@@ -2,27 +2,27 @@
 
 The published image was built from the immutable base image:
 
-eclipse-temurin:21-jre-noble@sha256:b4f9d2a0bc273417cf5219b7b832bbf0493ed500b7b57d5001d9f83374659060
+eclipse-temurin:21-jre-noble@sha256:5112224de7021c323cbd1ba750c49c4366525aaa91d0b24ce8fe8708f78e4600
 
 The exact platform manifests inspected for package/source mapping were:
 
-- linux/amd64: eclipse-temurin:21-jre-noble@sha256:5163bb00d92964062cec11ae401b1250ba71cad753710f2a4b3bacd90fa61606
-- linux/arm64: eclipse-temurin:21-jre-noble@sha256:5e730d47a69254d2350597902ad9e1face33ab3091c124286e86262c525e45de
+- linux/amd64: eclipse-temurin:21-jre-noble@sha256:8db872730425856454738752cb4e44f6e7bbc8d61f888dbf2c3dbdaede71a505
+- linux/arm64: eclipse-temurin:21-jre-noble@sha256:6fff4213e68fff26ba2b4fb2768e6c7e0649b1bf462887f55716bb600974fe09
 
 Complete corresponding source material collected for the Ubuntu packages
 present in both published architectures and for the Eclipse Temurin/OpenJDK
 runtime is available without charge through both of these locations:
 
-- OCI/GHCR artifact: ghcr.io/fwe86/docker-bastillion@sha256:31725b67b3affa9447b20650eb061c65905b2f3d158baa0a7cc8806f37360d6c
-- GitHub Release asset: https://github.com/fwe86/docker-bastillion/releases/download/source-6.0.4-1d39fd976257-b4f9d2a0bc27/docker-bastillion-6.0.4-base-sources-1d39fd976257-b4f9d2a0bc27.tar.gz
+- OCI/GHCR artifact: ghcr.io/fwe86/docker-bastillion@sha256:fd5db74f4c085d53e7d206bc0e50267946cd80ef299a523b2763a01ded257acf
+- GitHub Release asset: https://github.com/fwe86/docker-bastillion/releases/download/source-6.0.5-a1c7bb90277c-5112224de702/docker-bastillion-6.0.5-base-sources-a1c7bb90277c-5112224de702.tar.gz
 
 Source archive SHA-256:
 
-77dc88b9b7e16545329cb42eb3c9ebc6d4f16717977b4ea631dd175c032e981d
+7222dea26236a0850a8c2404f67532c5c7134f31f78df8a37ffab9784279d3eb
 
 To retrieve the immutable OCI artifact by digest:
 
-oras pull ghcr.io/fwe86/docker-bastillion@sha256:31725b67b3affa9447b20650eb061c65905b2f3d158baa0a7cc8806f37360d6c
+oras pull ghcr.io/fwe86/docker-bastillion@sha256:fd5db74f4c085d53e7d206bc0e50267946cd80ef299a523b2763a01ded257acf
 
 The source bundle contains exact binary-to-source package inventories for
 linux/amd64 and linux/arm64, the exact Ubuntu source package versions with

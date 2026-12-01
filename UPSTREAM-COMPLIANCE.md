@@ -1,9 +1,9 @@
 # Bastillion redistribution compliance bundle
 
 Upstream repository: `Loophole-LLC/Bastillion`  
-Upstream tag: `v6.0.4`  
-Upstream version: `6.0.4`  
-Upstream JAR SHA-256: `0e89b0dd8cc94e81d3c4cf21054dc03f5f5dd9763d196939177850e86bdbc34b`
+Upstream tag: `v6.0.5`  
+Upstream version: `6.0.5`  
+Upstream JAR SHA-256: `170da7928c474b1b9ac5dfc22d06b9d02c56e5bdcfd5ceaa0e781acce91bef44`
 
 This bundle supplements, and does not replace, the upstream Bastillion license.
 It preserves legal notices from the official shaded JAR and independently collects
