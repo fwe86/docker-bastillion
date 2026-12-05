@@ -2,7 +2,7 @@
 
 The published image was built from the immutable base image:
 
-eclipse-temurin:21-jre-noble@sha256:4a673699672c04b06a19246c9e8e9ddfc2ef1bfc92a9a0848700703029a4f28b
+eclipse-temurin:21-jre-noble@sha256:d8c4be3c3bfbb003cf84ce7ad32dd73533cee8f21bd8a0a1f9a38eaddcdfd443
 
 The exact platform manifests inspected for package/source mapping were:
 
@@ -13,16 +13,16 @@ Complete corresponding source material collected for the Ubuntu packages
 present in both published architectures and for the Eclipse Temurin/OpenJDK
 runtime is available without charge through both of these locations:
 
-- OCI/GHCR artifact: ghcr.io/fwe86/docker-bastillion@sha256:b3071c80bf9b78d3ae5aa227ffb44f18458e63d0bc6da75055fdfd15be02e0d0
-- GitHub Release asset: https://github.com/fwe86/docker-bastillion/releases/download/source-6.0.5-40a466652480-4a673699672c/docker-bastillion-6.0.5-base-sources-40a466652480-4a673699672c.tar.gz
+- OCI/GHCR artifact: ghcr.io/fwe86/docker-bastillion@sha256:0c7b3c88fdc5fea5c7962f98fc2cfd9287f84681265d4c4f55de6e7255b7d1d8
+- GitHub Release asset: https://github.com/fwe86/docker-bastillion/releases/download/source-6.0.5-f7eeba6326c7-d8c4be3c3bfb/docker-bastillion-6.0.5-base-sources-f7eeba6326c7-d8c4be3c3bfb.tar.gz
 
 Source archive SHA-256:
 
-a5645223ab29e5157d317be39d2d3c852dce6f7916db0f1987f7841e2623c1dd
+c88d5171367c79c2fecf98b5bdd9c2fcd6cece32baab3a79a5f3700d38d43366
 
 To retrieve the immutable OCI artifact by digest:
 
-oras pull ghcr.io/fwe86/docker-bastillion@sha256:b3071c80bf9b78d3ae5aa227ffb44f18458e63d0bc6da75055fdfd15be02e0d0
+oras pull ghcr.io/fwe86/docker-bastillion@sha256:0c7b3c88fdc5fea5c7962f98fc2cfd9287f84681265d4c4f55de6e7255b7d1d8
 
 The source bundle contains exact binary-to-source package inventories for
 linux/amd64 and linux/arm64, the exact Ubuntu source package versions with
