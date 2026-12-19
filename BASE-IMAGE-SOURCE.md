@@ -13,8 +13,8 @@ Complete corresponding source material collected for the Ubuntu packages
 present in both published architectures and for the Eclipse Temurin/OpenJDK
 runtime is available without charge through both of these locations:
 
-- OCI/GHCR artifact: ghcr.io/fwe86/docker-bastillion@sha256:f0a6b9b6a36f386c42e21c6073df1e7c74bb8a7f24b38c080bf425e884ac2d23
-- GitHub Release asset: https://github.com/fwe86/docker-bastillion/releases/download/source-6.0.5-d0fba19a8a03-db4cf61361c5/docker-bastillion-6.0.5-base-sources-d0fba19a8a03-db4cf61361c5.tar.gz
+- OCI/GHCR artifact: ghcr.io/fwe86/docker-bastillion@sha256:ebaa2ed887a52cbdbebfe3fc53abedf838ab51e8ae90102212b9b4f7ac118327
+- GitHub Release asset: https://github.com/fwe86/docker-bastillion/releases/download/source-6.0.6-0d7a55519404-db4cf61361c5/docker-bastillion-6.0.6-base-sources-0d7a55519404-db4cf61361c5.tar.gz
 
 Source archive SHA-256:
 
@@ -22,7 +22,7 @@ Source archive SHA-256:
 
 To retrieve the immutable OCI artifact by digest:
 
-oras pull ghcr.io/fwe86/docker-bastillion@sha256:f0a6b9b6a36f386c42e21c6073df1e7c74bb8a7f24b38c080bf425e884ac2d23
+oras pull ghcr.io/fwe86/docker-bastillion@sha256:ebaa2ed887a52cbdbebfe3fc53abedf838ab51e8ae90102212b9b4f7ac118327
 
 The source bundle contains exact binary-to-source package inventories for
 linux/amd64 and linux/arm64, the exact Ubuntu source package versions with
